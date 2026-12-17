@@ -21,6 +21,10 @@ lightweight-plant-disease-vqa/
 │   └── mnet_lstm_finetuned_concat_raw_paraphrases/seed42/model_best.pth       # Inference weights + vocab/config (~26.1 MB)
 ├── results/
 │   ├── tables/summary.csv                                          # Seed-averaged summary grouped by study design stage
+│   ├── tables/error_decomposition.{md,json}                        # Paraphrase error decomposition (Table 7, Sect. 5.4)
+│   ├── tables/cell_analysis.csv                                    # Accuracy per disease x intent x test phrasing
+│   ├── tables/split_disjointness.json                              # Image-disjointness check of the splits (Sect. 3)
+│   ├── <stage>/<configuration>/seed<N>/predictions_test*.csv.gz    # Per-pair test predictions (template / paraphrase)
 │   ├── baselines/                                                  # Frozen MobileNetV3/DeiT + Bi-LSTM/BERT baselines
 │   ├── encoder_finetuning/                                         # Partial encoder fine-tuning runs
 │   ├── fusion/                                                     # Fusion operator comparisons (frozen encoders)
@@ -30,6 +34,8 @@ lightweight-plant-disease-vqa/
 ├── logs/
 │   ├── baselines/, encoder_finetuning/, fusion/, self_attention/, combined/, lvlm_reference/
 │   └── *.log                                                       # Session, validation, and latency benchmark logs
+├── scripts/
+│   └── analyze_errors.py                                           # Error decomposition and cell analysis from the predictions
 ├── requirements.txt
 └── .gitignore
 ```
@@ -45,3 +51,19 @@ pip install -r requirements.txt
 ```
 
 Open and run `proposed_mnet_lstm_para.ipynb` from the repository root to inspect the architecture and run inference on `examples/sample_rice_brown_spot.jpg` (or replace `IMAGE_PATH` with any leaf image).
+
+## Error Analysis (revised manuscript)
+
+The paraphrase error decomposition (wrong-group, image-recognition and wording-induced errors; Table 7 and Sect. 5.4) and the accuracy per disease, intent and test phrasing are computed from the released per-pair predictions of all 30 configurations and 3 seeds, without running any model:
+
+```bash
+python scripts/analyze_errors.py
+```
+
+This regenerates `results/tables/error_decomposition.{md,json}` and `results/tables/cell_analysis.csv`. With a local copy of the RiMa VQA splits, the image-disjointness check of Sect. 3 (shared image identifiers and byte-identical files, MD5) is also run:
+
+```bash
+python scripts/analyze_errors.py --data_dir /path/to/rima_vqa_dataset --image_root /path/to/images
+```
+
+Each `predictions_test*.csv.gz` file has the columns `id, image_id, category, question, gt_answer, pred_answer`.

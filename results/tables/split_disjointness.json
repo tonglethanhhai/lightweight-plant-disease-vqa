@@ -1,0 +1,27 @@
+{
+  "images": {
+    "train": 28693,
+    "val": 4055,
+    "test": 8225
+  },
+  "shared_image_ids": {
+    "train-val": 0,
+    "train-test": 0,
+    "val-test": 0
+  },
+  "shared_image_paths": {
+    "train-val": 0,
+    "train-test": 0,
+    "val-test": 0
+  },
+  "shared_md5": {
+    "train-val": 0,
+    "train-test": 0,
+    "val-test": 0
+  },
+  "within_split_duplicate_files": {
+    "train": 152,
+    "val": 18,
+    "test": 43
+  }
+}

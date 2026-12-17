@@ -1,0 +1,505 @@
+model,disease,intent,question,n_pairs_all_seeds,accuracy
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,perception,Classify the disease on this leaf.,534,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,perception,Determine which disease affects the leaf shown.,549,99.45
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",567,99.29
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,perception,TEMPLATE,2772,99.6
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,perception,What is the disease of this leaf?,513,99.42
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,perception,Which pathogen symptom is visible on this leaf?,609,99.84
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,perception,Classify the disease on this leaf.,420,92.86
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,perception,Determine which disease affects the leaf shown.,456,93.64
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",405,98.02
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,perception,TEMPLATE,2301,95.18
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,perception,What is the disease of this leaf?,549,95.81
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,perception,Which pathogen symptom is visible on this leaf?,471,95.54
+combined/mnet_bert_finetuned_mutan_paraphrases,Bacterial leaf blight on a rice leaf.,perception,Classify the disease on this leaf.,156,99.36
+combined/mnet_bert_finetuned_mutan_paraphrases,Bacterial leaf blight on a rice leaf.,perception,Determine which disease affects the leaf shown.,156,94.23
+combined/mnet_bert_finetuned_mutan_paraphrases,Bacterial leaf blight on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",171,91.23
+combined/mnet_bert_finetuned_mutan_paraphrases,Bacterial leaf blight on a rice leaf.,perception,TEMPLATE,801,95.51
+combined/mnet_bert_finetuned_mutan_paraphrases,Bacterial leaf blight on a rice leaf.,perception,What is the disease of this leaf?,156,97.44
+combined/mnet_bert_finetuned_mutan_paraphrases,Bacterial leaf blight on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,162,95.68
+combined/mnet_bert_finetuned_mutan_paraphrases,Bacterial leaf streak on a rice leaf.,perception,Classify the disease on this leaf.,111,96.4
+combined/mnet_bert_finetuned_mutan_paraphrases,Bacterial leaf streak on a rice leaf.,perception,Determine which disease affects the leaf shown.,159,95.6
+combined/mnet_bert_finetuned_mutan_paraphrases,Bacterial leaf streak on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",132,96.21
+combined/mnet_bert_finetuned_mutan_paraphrases,Bacterial leaf streak on a rice leaf.,perception,TEMPLATE,717,95.96
+combined/mnet_bert_finetuned_mutan_paraphrases,Bacterial leaf streak on a rice leaf.,perception,What is the disease of this leaf?,162,96.3
+combined/mnet_bert_finetuned_mutan_paraphrases,Bacterial leaf streak on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,153,95.42
+combined/mnet_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,perception,Classify the disease on this leaf.,435,91.26
+combined/mnet_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,perception,Determine which disease affects the leaf shown.,630,89.68
+combined/mnet_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",531,87.57
+combined/mnet_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,perception,TEMPLATE,2721,89.45
+combined/mnet_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,perception,What is the disease of this leaf?,576,89.06
+combined/mnet_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,549,90.35
+combined/mnet_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,perception,Classify the disease on this leaf.,447,87.02
+combined/mnet_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,perception,Determine which disease affects the leaf shown.,453,84.99
+combined/mnet_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",468,91.03
+combined/mnet_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,perception,TEMPLATE,2265,87.9
+combined/mnet_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,perception,What is the disease of this leaf?,444,90.32
+combined/mnet_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,453,86.31
+combined/mnet_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,perception,Classify the disease on this leaf.,84,90.48
+combined/mnet_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,perception,Determine which disease affects the leaf shown.,90,90.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",111,95.5
+combined/mnet_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,perception,TEMPLATE,483,93.58
+combined/mnet_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,perception,What is the disease of this leaf?,99,98.99
+combined/mnet_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,99,91.92
+combined/mnet_bert_finetuned_mutan_paraphrases,Maize lethal necrosis on a maize leaf.,perception,Classify the disease on this leaf.,438,97.95
+combined/mnet_bert_finetuned_mutan_paraphrases,Maize lethal necrosis on a maize leaf.,perception,Determine which disease affects the leaf shown.,417,98.32
+combined/mnet_bert_finetuned_mutan_paraphrases,Maize lethal necrosis on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",441,97.51
+combined/mnet_bert_finetuned_mutan_paraphrases,Maize lethal necrosis on a maize leaf.,perception,TEMPLATE,2184,98.26
+combined/mnet_bert_finetuned_mutan_paraphrases,Maize lethal necrosis on a maize leaf.,perception,What is the disease of this leaf?,456,99.12
+combined/mnet_bert_finetuned_mutan_paraphrases,Maize lethal necrosis on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,432,98.38
+combined/mnet_bert_finetuned_mutan_paraphrases,Maize streak virus disease on a maize leaf.,perception,Classify the disease on this leaf.,1002,98.6
+combined/mnet_bert_finetuned_mutan_paraphrases,Maize streak virus disease on a maize leaf.,perception,Determine which disease affects the leaf shown.,981,98.47
+combined/mnet_bert_finetuned_mutan_paraphrases,Maize streak virus disease on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",1050,97.24
+combined/mnet_bert_finetuned_mutan_paraphrases,Maize streak virus disease on a maize leaf.,perception,TEMPLATE,4896,98.24
+combined/mnet_bert_finetuned_mutan_paraphrases,Maize streak virus disease on a maize leaf.,perception,What is the disease of this leaf?,945,98.84
+combined/mnet_bert_finetuned_mutan_paraphrases,Maize streak virus disease on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,918,98.15
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,perception,Classify the disease on this leaf.,90,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,perception,Determine which disease affects the leaf shown.,81,96.3
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",81,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,perception,TEMPLATE,408,98.53
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,perception,What is the disease of this leaf?,78,98.72
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,78,96.15
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,perception,Classify the disease on this leaf.,261,99.62
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,perception,Determine which disease affects the leaf shown.,312,98.4
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",315,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,perception,TEMPLATE,1395,99.43
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,perception,What is the disease of this leaf?,246,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,261,99.62
+combined/mnet_bert_finetuned_mutan_paraphrases,Rice tungro disease on a rice leaf.,perception,Classify the disease on this leaf.,441,87.3
+combined/mnet_bert_finetuned_mutan_paraphrases,Rice tungro disease on a rice leaf.,perception,Determine which disease affects the leaf shown.,393,90.84
+combined/mnet_bert_finetuned_mutan_paraphrases,Rice tungro disease on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",375,90.4
+combined/mnet_bert_finetuned_mutan_paraphrases,Rice tungro disease on a rice leaf.,perception,TEMPLATE,2052,90.16
+combined/mnet_bert_finetuned_mutan_paraphrases,Rice tungro disease on a rice leaf.,perception,What is the disease of this leaf?,411,91.97
+combined/mnet_bert_finetuned_mutan_paraphrases,Rice tungro disease on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,432,90.74
+combined/mnet_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,perception,Classify the disease on this leaf.,333,94.89
+combined/mnet_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,perception,Determine which disease affects the leaf shown.,372,89.78
+combined/mnet_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",330,92.12
+combined/mnet_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,perception,TEMPLATE,1680,92.32
+combined/mnet_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,perception,What is the disease of this leaf?,339,91.45
+combined/mnet_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,306,93.79
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,presence,Are lesions present on the leaf?,582,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,presence,Do lesions appear on the leaf?,561,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,presence,Does this leaf exhibit lesions?,612,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,presence,Has this leaf got any lesions?,495,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,presence,Is there a lesion on this leaf?,522,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,presence,TEMPLATE,2772,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,presence,Are lesions present on the leaf?,435,95.4
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,presence,Do lesions appear on the leaf?,459,96.95
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,presence,Does this leaf exhibit lesions?,525,96.0
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,presence,Has this leaf got any lesions?,486,95.68
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,presence,Is there a lesion on this leaf?,396,97.47
+combined/mnet_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,presence,TEMPLATE,2301,96.26
+combined/mnet_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,presence,Are lesions present on the leaf?,93,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,presence,Do lesions appear on the leaf?,96,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,presence,Does this leaf exhibit lesions?,129,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,presence,Has this leaf got any lesions?,108,97.22
+combined/mnet_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,presence,Is there a lesion on this leaf?,135,98.52
+combined/mnet_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,presence,TEMPLATE,561,99.11
+combined/mnet_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,presence,Are lesions present on the leaf?,153,96.08
+combined/mnet_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,presence,Do lesions appear on the leaf?,228,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,presence,Does this leaf exhibit lesions?,231,98.27
+combined/mnet_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,presence,Has this leaf got any lesions?,249,99.6
+combined/mnet_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,presence,Is there a lesion on this leaf?,180,97.22
+combined/mnet_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,presence,TEMPLATE,1041,98.46
+combined/mnet_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,presence,Are lesions present on the leaf?,18,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,presence,Do lesions appear on the leaf?,24,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,presence,Does this leaf exhibit lesions?,18,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,presence,Has this leaf got any lesions?,27,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,presence,Is there a lesion on this leaf?,21,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,presence,TEMPLATE,108,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,presence,Are lesions present on the leaf?,21,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,presence,Do lesions appear on the leaf?,12,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,presence,Does this leaf exhibit lesions?,12,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,presence,Has this leaf got any lesions?,33,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,presence,Is there a lesion on this leaf?,18,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,presence,TEMPLATE,96,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,presence,Are lesions present on the leaf?,117,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,presence,Do lesions appear on the leaf?,72,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,presence,Does this leaf exhibit lesions?,96,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,presence,Has this leaf got any lesions?,93,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,presence,Is there a lesion on this leaf?,99,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,presence,TEMPLATE,477,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,presence,Are lesions present on the leaf?,144,93.75
+combined/mnet_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,presence,Do lesions appear on the leaf?,141,100.0
+combined/mnet_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,presence,Does this leaf exhibit lesions?,189,96.3
+combined/mnet_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,presence,Has this leaf got any lesions?,162,96.91
+combined/mnet_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,presence,Is there a lesion on this leaf?,138,94.2
+combined/mnet_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,presence,TEMPLATE,774,96.25
+combined/mnet_lstm_finetuned_concat_raw,A healthy maize leaf.,perception,Classify the disease on this leaf.,534,100.0
+combined/mnet_lstm_finetuned_concat_raw,A healthy maize leaf.,perception,Determine which disease affects the leaf shown.,549,99.27
+combined/mnet_lstm_finetuned_concat_raw,A healthy maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",567,99.29
+combined/mnet_lstm_finetuned_concat_raw,A healthy maize leaf.,perception,TEMPLATE,2772,99.68
+combined/mnet_lstm_finetuned_concat_raw,A healthy maize leaf.,perception,What is the disease of this leaf?,513,99.42
+combined/mnet_lstm_finetuned_concat_raw,A healthy maize leaf.,perception,Which pathogen symptom is visible on this leaf?,609,99.84
+combined/mnet_lstm_finetuned_concat_raw,A healthy rice leaf.,perception,Classify the disease on this leaf.,420,92.86
+combined/mnet_lstm_finetuned_concat_raw,A healthy rice leaf.,perception,Determine which disease affects the leaf shown.,456,91.89
+combined/mnet_lstm_finetuned_concat_raw,A healthy rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",405,98.52
+combined/mnet_lstm_finetuned_concat_raw,A healthy rice leaf.,perception,TEMPLATE,2301,94.57
+combined/mnet_lstm_finetuned_concat_raw,A healthy rice leaf.,perception,What is the disease of this leaf?,549,94.72
+combined/mnet_lstm_finetuned_concat_raw,A healthy rice leaf.,perception,Which pathogen symptom is visible on this leaf?,471,95.54
+combined/mnet_lstm_finetuned_concat_raw,Bacterial leaf blight on a rice leaf.,perception,Classify the disease on this leaf.,156,98.72
+combined/mnet_lstm_finetuned_concat_raw,Bacterial leaf blight on a rice leaf.,perception,Determine which disease affects the leaf shown.,156,94.23
+combined/mnet_lstm_finetuned_concat_raw,Bacterial leaf blight on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",171,91.81
+combined/mnet_lstm_finetuned_concat_raw,Bacterial leaf blight on a rice leaf.,perception,TEMPLATE,801,96.0
+combined/mnet_lstm_finetuned_concat_raw,Bacterial leaf blight on a rice leaf.,perception,What is the disease of this leaf?,156,98.72
+combined/mnet_lstm_finetuned_concat_raw,Bacterial leaf blight on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,162,96.3
+combined/mnet_lstm_finetuned_concat_raw,Bacterial leaf streak on a rice leaf.,perception,Classify the disease on this leaf.,111,97.3
+combined/mnet_lstm_finetuned_concat_raw,Bacterial leaf streak on a rice leaf.,perception,Determine which disease affects the leaf shown.,159,96.23
+combined/mnet_lstm_finetuned_concat_raw,Bacterial leaf streak on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",132,96.97
+combined/mnet_lstm_finetuned_concat_raw,Bacterial leaf streak on a rice leaf.,perception,TEMPLATE,717,95.26
+combined/mnet_lstm_finetuned_concat_raw,Bacterial leaf streak on a rice leaf.,perception,What is the disease of this leaf?,162,96.3
+combined/mnet_lstm_finetuned_concat_raw,Bacterial leaf streak on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,153,90.85
+combined/mnet_lstm_finetuned_concat_raw,Blast on a rice leaf.,perception,Classify the disease on this leaf.,435,89.2
+combined/mnet_lstm_finetuned_concat_raw,Blast on a rice leaf.,perception,Determine which disease affects the leaf shown.,630,88.41
+combined/mnet_lstm_finetuned_concat_raw,Blast on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",531,87.57
+combined/mnet_lstm_finetuned_concat_raw,Blast on a rice leaf.,perception,TEMPLATE,2721,89.01
+combined/mnet_lstm_finetuned_concat_raw,Blast on a rice leaf.,perception,What is the disease of this leaf?,576,87.5
+combined/mnet_lstm_finetuned_concat_raw,Blast on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,549,91.26
+combined/mnet_lstm_finetuned_concat_raw,Brown spot on a rice leaf.,perception,Classify the disease on this leaf.,447,86.8
+combined/mnet_lstm_finetuned_concat_raw,Brown spot on a rice leaf.,perception,Determine which disease affects the leaf shown.,453,87.42
+combined/mnet_lstm_finetuned_concat_raw,Brown spot on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",468,90.17
+combined/mnet_lstm_finetuned_concat_raw,Brown spot on a rice leaf.,perception,TEMPLATE,2265,87.24
+combined/mnet_lstm_finetuned_concat_raw,Brown spot on a rice leaf.,perception,What is the disease of this leaf?,444,88.29
+combined/mnet_lstm_finetuned_concat_raw,Brown spot on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,453,85.87
+combined/mnet_lstm_finetuned_concat_raw,Gray leaf spot on a maize leaf.,perception,Classify the disease on this leaf.,84,94.05
+combined/mnet_lstm_finetuned_concat_raw,Gray leaf spot on a maize leaf.,perception,Determine which disease affects the leaf shown.,90,90.0
+combined/mnet_lstm_finetuned_concat_raw,Gray leaf spot on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",111,97.3
+combined/mnet_lstm_finetuned_concat_raw,Gray leaf spot on a maize leaf.,perception,TEMPLATE,483,94.62
+combined/mnet_lstm_finetuned_concat_raw,Gray leaf spot on a maize leaf.,perception,What is the disease of this leaf?,99,100.0
+combined/mnet_lstm_finetuned_concat_raw,Gray leaf spot on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,99,91.92
+combined/mnet_lstm_finetuned_concat_raw,Maize lethal necrosis on a maize leaf.,perception,Classify the disease on this leaf.,438,97.72
+combined/mnet_lstm_finetuned_concat_raw,Maize lethal necrosis on a maize leaf.,perception,Determine which disease affects the leaf shown.,417,98.8
+combined/mnet_lstm_finetuned_concat_raw,Maize lethal necrosis on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",441,98.41
+combined/mnet_lstm_finetuned_concat_raw,Maize lethal necrosis on a maize leaf.,perception,TEMPLATE,2184,98.44
+combined/mnet_lstm_finetuned_concat_raw,Maize lethal necrosis on a maize leaf.,perception,What is the disease of this leaf?,456,98.68
+combined/mnet_lstm_finetuned_concat_raw,Maize lethal necrosis on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,432,98.15
+combined/mnet_lstm_finetuned_concat_raw,Maize streak virus disease on a maize leaf.,perception,Classify the disease on this leaf.,1002,97.8
+combined/mnet_lstm_finetuned_concat_raw,Maize streak virus disease on a maize leaf.,perception,Determine which disease affects the leaf shown.,981,97.96
+combined/mnet_lstm_finetuned_concat_raw,Maize streak virus disease on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",1050,96.95
+combined/mnet_lstm_finetuned_concat_raw,Maize streak virus disease on a maize leaf.,perception,TEMPLATE,4896,97.81
+combined/mnet_lstm_finetuned_concat_raw,Maize streak virus disease on a maize leaf.,perception,What is the disease of this leaf?,945,98.52
+combined/mnet_lstm_finetuned_concat_raw,Maize streak virus disease on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,918,98.04
+combined/mnet_lstm_finetuned_concat_raw,Northern corn leaf spot on a maize leaf.,perception,Classify the disease on this leaf.,90,100.0
+combined/mnet_lstm_finetuned_concat_raw,Northern corn leaf spot on a maize leaf.,perception,Determine which disease affects the leaf shown.,81,95.06
+combined/mnet_lstm_finetuned_concat_raw,Northern corn leaf spot on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",81,100.0
+combined/mnet_lstm_finetuned_concat_raw,Northern corn leaf spot on a maize leaf.,perception,TEMPLATE,408,98.53
+combined/mnet_lstm_finetuned_concat_raw,Northern corn leaf spot on a maize leaf.,perception,What is the disease of this leaf?,78,100.0
+combined/mnet_lstm_finetuned_concat_raw,Northern corn leaf spot on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,78,97.44
+combined/mnet_lstm_finetuned_concat_raw,Northern leaf blight on a maize leaf.,perception,Classify the disease on this leaf.,261,100.0
+combined/mnet_lstm_finetuned_concat_raw,Northern leaf blight on a maize leaf.,perception,Determine which disease affects the leaf shown.,312,97.76
+combined/mnet_lstm_finetuned_concat_raw,Northern leaf blight on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",315,100.0
+combined/mnet_lstm_finetuned_concat_raw,Northern leaf blight on a maize leaf.,perception,TEMPLATE,1395,99.64
+combined/mnet_lstm_finetuned_concat_raw,Northern leaf blight on a maize leaf.,perception,What is the disease of this leaf?,246,100.0
+combined/mnet_lstm_finetuned_concat_raw,Northern leaf blight on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,261,100.0
+combined/mnet_lstm_finetuned_concat_raw,Rice tungro disease on a rice leaf.,perception,Classify the disease on this leaf.,441,89.34
+combined/mnet_lstm_finetuned_concat_raw,Rice tungro disease on a rice leaf.,perception,Determine which disease affects the leaf shown.,393,91.86
+combined/mnet_lstm_finetuned_concat_raw,Rice tungro disease on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",375,92.53
+combined/mnet_lstm_finetuned_concat_raw,Rice tungro disease on a rice leaf.,perception,TEMPLATE,2052,91.86
+combined/mnet_lstm_finetuned_concat_raw,Rice tungro disease on a rice leaf.,perception,What is the disease of this leaf?,411,93.19
+combined/mnet_lstm_finetuned_concat_raw,Rice tungro disease on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,432,92.36
+combined/mnet_lstm_finetuned_concat_raw,Sheath blight on a rice leaf.,perception,Classify the disease on this leaf.,333,94.89
+combined/mnet_lstm_finetuned_concat_raw,Sheath blight on a rice leaf.,perception,Determine which disease affects the leaf shown.,372,90.59
+combined/mnet_lstm_finetuned_concat_raw,Sheath blight on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",330,91.82
+combined/mnet_lstm_finetuned_concat_raw,Sheath blight on a rice leaf.,perception,TEMPLATE,1680,92.2
+combined/mnet_lstm_finetuned_concat_raw,Sheath blight on a rice leaf.,perception,What is the disease of this leaf?,339,90.27
+combined/mnet_lstm_finetuned_concat_raw,Sheath blight on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,306,93.46
+combined/mnet_lstm_finetuned_concat_raw,A healthy maize leaf.,presence,Are lesions present on the leaf?,582,99.83
+combined/mnet_lstm_finetuned_concat_raw,A healthy maize leaf.,presence,Do lesions appear on the leaf?,561,8.56
+combined/mnet_lstm_finetuned_concat_raw,A healthy maize leaf.,presence,Does this leaf exhibit lesions?,612,0.0
+combined/mnet_lstm_finetuned_concat_raw,A healthy maize leaf.,presence,Has this leaf got any lesions?,495,0.0
+combined/mnet_lstm_finetuned_concat_raw,A healthy maize leaf.,presence,Is there a lesion on this leaf?,522,71.07
+combined/mnet_lstm_finetuned_concat_raw,A healthy maize leaf.,presence,TEMPLATE,2772,99.96
+combined/mnet_lstm_finetuned_concat_raw,A healthy rice leaf.,presence,Are lesions present on the leaf?,435,95.86
+combined/mnet_lstm_finetuned_concat_raw,A healthy rice leaf.,presence,Do lesions appear on the leaf?,459,17.43
+combined/mnet_lstm_finetuned_concat_raw,A healthy rice leaf.,presence,Does this leaf exhibit lesions?,525,0.0
+combined/mnet_lstm_finetuned_concat_raw,A healthy rice leaf.,presence,Has this leaf got any lesions?,486,0.0
+combined/mnet_lstm_finetuned_concat_raw,A healthy rice leaf.,presence,Is there a lesion on this leaf?,396,85.1
+combined/mnet_lstm_finetuned_concat_raw,A healthy rice leaf.,presence,TEMPLATE,2301,96.35
+combined/mnet_lstm_finetuned_concat_raw,Blast on a rice leaf.,presence,Are lesions present on the leaf?,93,100.0
+combined/mnet_lstm_finetuned_concat_raw,Blast on a rice leaf.,presence,Do lesions appear on the leaf?,96,25.0
+combined/mnet_lstm_finetuned_concat_raw,Blast on a rice leaf.,presence,Does this leaf exhibit lesions?,129,0.0
+combined/mnet_lstm_finetuned_concat_raw,Blast on a rice leaf.,presence,Has this leaf got any lesions?,108,0.0
+combined/mnet_lstm_finetuned_concat_raw,Blast on a rice leaf.,presence,Is there a lesion on this leaf?,135,87.41
+combined/mnet_lstm_finetuned_concat_raw,Blast on a rice leaf.,presence,TEMPLATE,561,98.93
+combined/mnet_lstm_finetuned_concat_raw,Brown spot on a rice leaf.,presence,Are lesions present on the leaf?,153,92.81
+combined/mnet_lstm_finetuned_concat_raw,Brown spot on a rice leaf.,presence,Do lesions appear on the leaf?,228,21.05
+combined/mnet_lstm_finetuned_concat_raw,Brown spot on a rice leaf.,presence,Does this leaf exhibit lesions?,231,0.0
+combined/mnet_lstm_finetuned_concat_raw,Brown spot on a rice leaf.,presence,Has this leaf got any lesions?,249,0.0
+combined/mnet_lstm_finetuned_concat_raw,Brown spot on a rice leaf.,presence,Is there a lesion on this leaf?,180,88.33
+combined/mnet_lstm_finetuned_concat_raw,Brown spot on a rice leaf.,presence,TEMPLATE,1041,97.69
+combined/mnet_lstm_finetuned_concat_raw,Gray leaf spot on a maize leaf.,presence,Are lesions present on the leaf?,18,100.0
+combined/mnet_lstm_finetuned_concat_raw,Gray leaf spot on a maize leaf.,presence,Do lesions appear on the leaf?,24,16.67
+combined/mnet_lstm_finetuned_concat_raw,Gray leaf spot on a maize leaf.,presence,Does this leaf exhibit lesions?,18,0.0
+combined/mnet_lstm_finetuned_concat_raw,Gray leaf spot on a maize leaf.,presence,Has this leaf got any lesions?,27,0.0
+combined/mnet_lstm_finetuned_concat_raw,Gray leaf spot on a maize leaf.,presence,Is there a lesion on this leaf?,21,71.43
+combined/mnet_lstm_finetuned_concat_raw,Gray leaf spot on a maize leaf.,presence,TEMPLATE,108,100.0
+combined/mnet_lstm_finetuned_concat_raw,Northern corn leaf spot on a maize leaf.,presence,Are lesions present on the leaf?,21,100.0
+combined/mnet_lstm_finetuned_concat_raw,Northern corn leaf spot on a maize leaf.,presence,Do lesions appear on the leaf?,12,25.0
+combined/mnet_lstm_finetuned_concat_raw,Northern corn leaf spot on a maize leaf.,presence,Does this leaf exhibit lesions?,12,0.0
+combined/mnet_lstm_finetuned_concat_raw,Northern corn leaf spot on a maize leaf.,presence,Has this leaf got any lesions?,33,0.0
+combined/mnet_lstm_finetuned_concat_raw,Northern corn leaf spot on a maize leaf.,presence,Is there a lesion on this leaf?,18,66.67
+combined/mnet_lstm_finetuned_concat_raw,Northern corn leaf spot on a maize leaf.,presence,TEMPLATE,96,100.0
+combined/mnet_lstm_finetuned_concat_raw,Northern leaf blight on a maize leaf.,presence,Are lesions present on the leaf?,117,100.0
+combined/mnet_lstm_finetuned_concat_raw,Northern leaf blight on a maize leaf.,presence,Do lesions appear on the leaf?,72,11.11
+combined/mnet_lstm_finetuned_concat_raw,Northern leaf blight on a maize leaf.,presence,Does this leaf exhibit lesions?,96,0.0
+combined/mnet_lstm_finetuned_concat_raw,Northern leaf blight on a maize leaf.,presence,Has this leaf got any lesions?,93,0.0
+combined/mnet_lstm_finetuned_concat_raw,Northern leaf blight on a maize leaf.,presence,Is there a lesion on this leaf?,99,67.68
+combined/mnet_lstm_finetuned_concat_raw,Northern leaf blight on a maize leaf.,presence,TEMPLATE,477,100.0
+combined/mnet_lstm_finetuned_concat_raw,Sheath blight on a rice leaf.,presence,Are lesions present on the leaf?,144,95.83
+combined/mnet_lstm_finetuned_concat_raw,Sheath blight on a rice leaf.,presence,Do lesions appear on the leaf?,141,19.15
+combined/mnet_lstm_finetuned_concat_raw,Sheath blight on a rice leaf.,presence,Does this leaf exhibit lesions?,189,0.0
+combined/mnet_lstm_finetuned_concat_raw,Sheath blight on a rice leaf.,presence,Has this leaf got any lesions?,162,0.0
+combined/mnet_lstm_finetuned_concat_raw,Sheath blight on a rice leaf.,presence,Is there a lesion on this leaf?,138,73.91
+combined/mnet_lstm_finetuned_concat_raw,Sheath blight on a rice leaf.,presence,TEMPLATE,774,96.77
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy maize leaf.,perception,Classify the disease on this leaf.,534,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy maize leaf.,perception,Determine which disease affects the leaf shown.,549,99.45
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",567,99.65
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy maize leaf.,perception,TEMPLATE,2772,99.71
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy maize leaf.,perception,What is the disease of this leaf?,513,99.42
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy maize leaf.,perception,Which pathogen symptom is visible on this leaf?,609,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy rice leaf.,perception,Classify the disease on this leaf.,420,92.38
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy rice leaf.,perception,Determine which disease affects the leaf shown.,456,92.98
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",405,97.04
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy rice leaf.,perception,TEMPLATE,2301,94.78
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy rice leaf.,perception,What is the disease of this leaf?,549,95.63
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy rice leaf.,perception,Which pathogen symptom is visible on this leaf?,471,95.75
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Bacterial leaf blight on a rice leaf.,perception,Classify the disease on this leaf.,156,97.44
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Bacterial leaf blight on a rice leaf.,perception,Determine which disease affects the leaf shown.,156,93.59
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Bacterial leaf blight on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",171,90.06
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Bacterial leaf blight on a rice leaf.,perception,TEMPLATE,801,95.01
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Bacterial leaf blight on a rice leaf.,perception,What is the disease of this leaf?,156,99.36
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Bacterial leaf blight on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,162,94.44
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Bacterial leaf streak on a rice leaf.,perception,Classify the disease on this leaf.,111,93.69
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Bacterial leaf streak on a rice leaf.,perception,Determine which disease affects the leaf shown.,159,96.86
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Bacterial leaf streak on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",132,97.73
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Bacterial leaf streak on a rice leaf.,perception,TEMPLATE,717,95.82
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Bacterial leaf streak on a rice leaf.,perception,What is the disease of this leaf?,162,96.91
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Bacterial leaf streak on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,153,93.46
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Blast on a rice leaf.,perception,Classify the disease on this leaf.,435,90.11
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Blast on a rice leaf.,perception,Determine which disease affects the leaf shown.,630,89.52
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Blast on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",531,85.5
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Blast on a rice leaf.,perception,TEMPLATE,2721,87.95
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Blast on a rice leaf.,perception,What is the disease of this leaf?,576,85.94
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Blast on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,549,89.07
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Brown spot on a rice leaf.,perception,Classify the disease on this leaf.,447,89.04
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Brown spot on a rice leaf.,perception,Determine which disease affects the leaf shown.,453,86.98
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Brown spot on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",468,92.31
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Brown spot on a rice leaf.,perception,TEMPLATE,2265,89.01
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Brown spot on a rice leaf.,perception,What is the disease of this leaf?,444,89.86
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Brown spot on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,453,86.75
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Gray leaf spot on a maize leaf.,perception,Classify the disease on this leaf.,84,92.86
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Gray leaf spot on a maize leaf.,perception,Determine which disease affects the leaf shown.,90,90.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Gray leaf spot on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",111,97.3
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Gray leaf spot on a maize leaf.,perception,TEMPLATE,483,94.62
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Gray leaf spot on a maize leaf.,perception,What is the disease of this leaf?,99,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Gray leaf spot on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,99,91.92
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Maize lethal necrosis on a maize leaf.,perception,Classify the disease on this leaf.,438,97.95
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Maize lethal necrosis on a maize leaf.,perception,Determine which disease affects the leaf shown.,417,98.56
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Maize lethal necrosis on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",441,97.28
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Maize lethal necrosis on a maize leaf.,perception,TEMPLATE,2184,98.44
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Maize lethal necrosis on a maize leaf.,perception,What is the disease of this leaf?,456,99.56
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Maize lethal necrosis on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,432,98.38
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Maize streak virus disease on a maize leaf.,perception,Classify the disease on this leaf.,1002,97.9
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Maize streak virus disease on a maize leaf.,perception,Determine which disease affects the leaf shown.,981,97.96
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Maize streak virus disease on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",1050,96.57
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Maize streak virus disease on a maize leaf.,perception,TEMPLATE,4896,97.67
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Maize streak virus disease on a maize leaf.,perception,What is the disease of this leaf?,945,98.1
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Maize streak virus disease on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,918,97.93
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern corn leaf spot on a maize leaf.,perception,Classify the disease on this leaf.,90,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern corn leaf spot on a maize leaf.,perception,Determine which disease affects the leaf shown.,81,98.77
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern corn leaf spot on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",81,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern corn leaf spot on a maize leaf.,perception,TEMPLATE,408,99.26
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern corn leaf spot on a maize leaf.,perception,What is the disease of this leaf?,78,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern corn leaf spot on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,78,97.44
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern leaf blight on a maize leaf.,perception,Classify the disease on this leaf.,261,99.23
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern leaf blight on a maize leaf.,perception,Determine which disease affects the leaf shown.,312,99.04
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern leaf blight on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",315,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern leaf blight on a maize leaf.,perception,TEMPLATE,1395,99.64
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern leaf blight on a maize leaf.,perception,What is the disease of this leaf?,246,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern leaf blight on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,261,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Rice tungro disease on a rice leaf.,perception,Classify the disease on this leaf.,441,88.44
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Rice tungro disease on a rice leaf.,perception,Determine which disease affects the leaf shown.,393,90.33
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Rice tungro disease on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",375,90.67
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Rice tungro disease on a rice leaf.,perception,TEMPLATE,2052,91.03
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Rice tungro disease on a rice leaf.,perception,What is the disease of this leaf?,411,94.4
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Rice tungro disease on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,432,91.44
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Sheath blight on a rice leaf.,perception,Classify the disease on this leaf.,333,95.5
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Sheath blight on a rice leaf.,perception,Determine which disease affects the leaf shown.,372,90.32
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Sheath blight on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",330,91.82
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Sheath blight on a rice leaf.,perception,TEMPLATE,1680,92.08
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Sheath blight on a rice leaf.,perception,What is the disease of this leaf?,339,89.68
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Sheath blight on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,306,93.46
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy maize leaf.,presence,Are lesions present on the leaf?,582,99.83
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy maize leaf.,presence,Do lesions appear on the leaf?,561,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy maize leaf.,presence,Does this leaf exhibit lesions?,612,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy maize leaf.,presence,Has this leaf got any lesions?,495,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy maize leaf.,presence,Is there a lesion on this leaf?,522,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy maize leaf.,presence,TEMPLATE,2772,99.96
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy rice leaf.,presence,Are lesions present on the leaf?,435,96.32
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy rice leaf.,presence,Do lesions appear on the leaf?,459,96.73
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy rice leaf.,presence,Does this leaf exhibit lesions?,525,96.95
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy rice leaf.,presence,Has this leaf got any lesions?,486,95.47
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy rice leaf.,presence,Is there a lesion on this leaf?,396,96.72
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,A healthy rice leaf.,presence,TEMPLATE,2301,96.48
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Blast on a rice leaf.,presence,Are lesions present on the leaf?,93,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Blast on a rice leaf.,presence,Do lesions appear on the leaf?,96,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Blast on a rice leaf.,presence,Does this leaf exhibit lesions?,129,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Blast on a rice leaf.,presence,Has this leaf got any lesions?,108,95.37
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Blast on a rice leaf.,presence,Is there a lesion on this leaf?,135,98.52
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Blast on a rice leaf.,presence,TEMPLATE,561,98.75
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Brown spot on a rice leaf.,presence,Are lesions present on the leaf?,153,94.12
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Brown spot on a rice leaf.,presence,Do lesions appear on the leaf?,228,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Brown spot on a rice leaf.,presence,Does this leaf exhibit lesions?,231,98.27
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Brown spot on a rice leaf.,presence,Has this leaf got any lesions?,249,97.99
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Brown spot on a rice leaf.,presence,Is there a lesion on this leaf?,180,97.78
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Brown spot on a rice leaf.,presence,TEMPLATE,1041,97.89
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Gray leaf spot on a maize leaf.,presence,Are lesions present on the leaf?,18,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Gray leaf spot on a maize leaf.,presence,Do lesions appear on the leaf?,24,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Gray leaf spot on a maize leaf.,presence,Does this leaf exhibit lesions?,18,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Gray leaf spot on a maize leaf.,presence,Has this leaf got any lesions?,27,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Gray leaf spot on a maize leaf.,presence,Is there a lesion on this leaf?,21,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Gray leaf spot on a maize leaf.,presence,TEMPLATE,108,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern corn leaf spot on a maize leaf.,presence,Are lesions present on the leaf?,21,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern corn leaf spot on a maize leaf.,presence,Do lesions appear on the leaf?,12,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern corn leaf spot on a maize leaf.,presence,Does this leaf exhibit lesions?,12,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern corn leaf spot on a maize leaf.,presence,Has this leaf got any lesions?,33,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern corn leaf spot on a maize leaf.,presence,Is there a lesion on this leaf?,18,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern corn leaf spot on a maize leaf.,presence,TEMPLATE,96,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern leaf blight on a maize leaf.,presence,Are lesions present on the leaf?,117,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern leaf blight on a maize leaf.,presence,Do lesions appear on the leaf?,72,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern leaf blight on a maize leaf.,presence,Does this leaf exhibit lesions?,96,98.96
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern leaf blight on a maize leaf.,presence,Has this leaf got any lesions?,93,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern leaf blight on a maize leaf.,presence,Is there a lesion on this leaf?,99,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Northern leaf blight on a maize leaf.,presence,TEMPLATE,477,99.79
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Sheath blight on a rice leaf.,presence,Are lesions present on the leaf?,144,95.83
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Sheath blight on a rice leaf.,presence,Do lesions appear on the leaf?,141,100.0
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Sheath blight on a rice leaf.,presence,Does this leaf exhibit lesions?,189,96.83
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Sheath blight on a rice leaf.,presence,Has this leaf got any lesions?,162,93.83
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Sheath blight on a rice leaf.,presence,Is there a lesion on this leaf?,138,94.93
+combined/mnet_lstm_finetuned_concat_raw_paraphrases,Sheath blight on a rice leaf.,presence,TEMPLATE,774,96.25
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,perception,Classify the disease on this leaf.,534,98.5
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,perception,Determine which disease affects the leaf shown.,549,99.64
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",567,98.94
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,perception,TEMPLATE,2772,99.35
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,perception,What is the disease of this leaf?,513,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,perception,Which pathogen symptom is visible on this leaf?,609,99.67
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,perception,Classify the disease on this leaf.,420,91.67
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,perception,Determine which disease affects the leaf shown.,456,93.64
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",405,94.32
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,perception,TEMPLATE,2301,94.31
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,perception,What is the disease of this leaf?,549,95.81
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,perception,Which pathogen symptom is visible on this leaf?,471,95.54
+combined/vit_bert_finetuned_mutan_paraphrases,Bacterial leaf blight on a rice leaf.,perception,Classify the disease on this leaf.,156,97.44
+combined/vit_bert_finetuned_mutan_paraphrases,Bacterial leaf blight on a rice leaf.,perception,Determine which disease affects the leaf shown.,156,95.51
+combined/vit_bert_finetuned_mutan_paraphrases,Bacterial leaf blight on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",171,87.13
+combined/vit_bert_finetuned_mutan_paraphrases,Bacterial leaf blight on a rice leaf.,perception,TEMPLATE,801,95.13
+combined/vit_bert_finetuned_mutan_paraphrases,Bacterial leaf blight on a rice leaf.,perception,What is the disease of this leaf?,156,99.36
+combined/vit_bert_finetuned_mutan_paraphrases,Bacterial leaf blight on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,162,96.91
+combined/vit_bert_finetuned_mutan_paraphrases,Bacterial leaf streak on a rice leaf.,perception,Classify the disease on this leaf.,111,98.2
+combined/vit_bert_finetuned_mutan_paraphrases,Bacterial leaf streak on a rice leaf.,perception,Determine which disease affects the leaf shown.,159,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Bacterial leaf streak on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",132,93.18
+combined/vit_bert_finetuned_mutan_paraphrases,Bacterial leaf streak on a rice leaf.,perception,TEMPLATE,717,97.07
+combined/vit_bert_finetuned_mutan_paraphrases,Bacterial leaf streak on a rice leaf.,perception,What is the disease of this leaf?,162,95.68
+combined/vit_bert_finetuned_mutan_paraphrases,Bacterial leaf streak on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,153,98.04
+combined/vit_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,perception,Classify the disease on this leaf.,435,89.89
+combined/vit_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,perception,Determine which disease affects the leaf shown.,630,87.94
+combined/vit_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",531,87.57
+combined/vit_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,perception,TEMPLATE,2721,87.69
+combined/vit_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,perception,What is the disease of this leaf?,576,86.11
+combined/vit_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,549,87.61
+combined/vit_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,perception,Classify the disease on this leaf.,447,83.89
+combined/vit_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,perception,Determine which disease affects the leaf shown.,453,86.75
+combined/vit_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",468,90.6
+combined/vit_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,perception,TEMPLATE,2265,87.51
+combined/vit_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,perception,What is the disease of this leaf?,444,90.77
+combined/vit_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,453,85.21
+combined/vit_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,perception,Classify the disease on this leaf.,84,94.05
+combined/vit_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,perception,Determine which disease affects the leaf shown.,90,86.67
+combined/vit_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",111,97.3
+combined/vit_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,perception,TEMPLATE,483,94.0
+combined/vit_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,perception,What is the disease of this leaf?,99,97.98
+combined/vit_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,99,92.93
+combined/vit_bert_finetuned_mutan_paraphrases,Maize lethal necrosis on a maize leaf.,perception,Classify the disease on this leaf.,438,97.26
+combined/vit_bert_finetuned_mutan_paraphrases,Maize lethal necrosis on a maize leaf.,perception,Determine which disease affects the leaf shown.,417,98.08
+combined/vit_bert_finetuned_mutan_paraphrases,Maize lethal necrosis on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",441,97.28
+combined/vit_bert_finetuned_mutan_paraphrases,Maize lethal necrosis on a maize leaf.,perception,TEMPLATE,2184,97.57
+combined/vit_bert_finetuned_mutan_paraphrases,Maize lethal necrosis on a maize leaf.,perception,What is the disease of this leaf?,456,97.15
+combined/vit_bert_finetuned_mutan_paraphrases,Maize lethal necrosis on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,432,98.15
+combined/vit_bert_finetuned_mutan_paraphrases,Maize streak virus disease on a maize leaf.,perception,Classify the disease on this leaf.,1002,97.41
+combined/vit_bert_finetuned_mutan_paraphrases,Maize streak virus disease on a maize leaf.,perception,Determine which disease affects the leaf shown.,981,98.06
+combined/vit_bert_finetuned_mutan_paraphrases,Maize streak virus disease on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",1050,97.43
+combined/vit_bert_finetuned_mutan_paraphrases,Maize streak virus disease on a maize leaf.,perception,TEMPLATE,4896,97.94
+combined/vit_bert_finetuned_mutan_paraphrases,Maize streak virus disease on a maize leaf.,perception,What is the disease of this leaf?,945,98.2
+combined/vit_bert_finetuned_mutan_paraphrases,Maize streak virus disease on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,918,98.69
+combined/vit_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,perception,Classify the disease on this leaf.,90,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,perception,Determine which disease affects the leaf shown.,81,96.3
+combined/vit_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",81,93.83
+combined/vit_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,perception,TEMPLATE,408,98.04
+combined/vit_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,perception,What is the disease of this leaf?,78,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,78,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,perception,Classify the disease on this leaf.,261,97.32
+combined/vit_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,perception,Determine which disease affects the leaf shown.,312,95.83
+combined/vit_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,perception,"Looking at this leaf, what disease would you diagnose?",315,99.37
+combined/vit_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,perception,TEMPLATE,1395,98.35
+combined/vit_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,perception,What is the disease of this leaf?,246,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,perception,Which pathogen symptom is visible on this leaf?,261,99.62
+combined/vit_bert_finetuned_mutan_paraphrases,Rice tungro disease on a rice leaf.,perception,Classify the disease on this leaf.,441,85.26
+combined/vit_bert_finetuned_mutan_paraphrases,Rice tungro disease on a rice leaf.,perception,Determine which disease affects the leaf shown.,393,93.38
+combined/vit_bert_finetuned_mutan_paraphrases,Rice tungro disease on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",375,87.47
+combined/vit_bert_finetuned_mutan_paraphrases,Rice tungro disease on a rice leaf.,perception,TEMPLATE,2052,89.38
+combined/vit_bert_finetuned_mutan_paraphrases,Rice tungro disease on a rice leaf.,perception,What is the disease of this leaf?,411,91.73
+combined/vit_bert_finetuned_mutan_paraphrases,Rice tungro disease on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,432,89.35
+combined/vit_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,perception,Classify the disease on this leaf.,333,95.5
+combined/vit_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,perception,Determine which disease affects the leaf shown.,372,90.59
+combined/vit_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,perception,"Looking at this leaf, what disease would you diagnose?",330,94.24
+combined/vit_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,perception,TEMPLATE,1680,92.98
+combined/vit_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,perception,What is the disease of this leaf?,339,90.86
+combined/vit_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,perception,Which pathogen symptom is visible on this leaf?,306,94.12
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,presence,Are lesions present on the leaf?,582,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,presence,Do lesions appear on the leaf?,561,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,presence,Does this leaf exhibit lesions?,612,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,presence,Has this leaf got any lesions?,495,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,presence,Is there a lesion on this leaf?,522,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy maize leaf.,presence,TEMPLATE,2772,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,presence,Are lesions present on the leaf?,435,95.63
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,presence,Do lesions appear on the leaf?,459,95.64
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,presence,Does this leaf exhibit lesions?,525,95.43
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,presence,Has this leaf got any lesions?,486,93.83
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,presence,Is there a lesion on this leaf?,396,96.21
+combined/vit_bert_finetuned_mutan_paraphrases,A healthy rice leaf.,presence,TEMPLATE,2301,95.18
+combined/vit_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,presence,Are lesions present on the leaf?,93,98.92
+combined/vit_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,presence,Do lesions appear on the leaf?,96,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,presence,Does this leaf exhibit lesions?,129,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,presence,Has this leaf got any lesions?,108,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,presence,Is there a lesion on this leaf?,135,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Blast on a rice leaf.,presence,TEMPLATE,561,99.82
+combined/vit_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,presence,Are lesions present on the leaf?,153,98.04
+combined/vit_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,presence,Do lesions appear on the leaf?,228,98.25
+combined/vit_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,presence,Does this leaf exhibit lesions?,231,94.81
+combined/vit_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,presence,Has this leaf got any lesions?,249,98.8
+combined/vit_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,presence,Is there a lesion on this leaf?,180,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Brown spot on a rice leaf.,presence,TEMPLATE,1041,97.89
+combined/vit_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,presence,Are lesions present on the leaf?,18,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,presence,Do lesions appear on the leaf?,24,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,presence,Does this leaf exhibit lesions?,18,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,presence,Has this leaf got any lesions?,27,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,presence,Is there a lesion on this leaf?,21,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Gray leaf spot on a maize leaf.,presence,TEMPLATE,108,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,presence,Are lesions present on the leaf?,21,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,presence,Do lesions appear on the leaf?,12,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,presence,Does this leaf exhibit lesions?,12,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,presence,Has this leaf got any lesions?,33,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,presence,Is there a lesion on this leaf?,18,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Northern corn leaf spot on a maize leaf.,presence,TEMPLATE,96,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,presence,Are lesions present on the leaf?,117,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,presence,Do lesions appear on the leaf?,72,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,presence,Does this leaf exhibit lesions?,96,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,presence,Has this leaf got any lesions?,93,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,presence,Is there a lesion on this leaf?,99,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Northern leaf blight on a maize leaf.,presence,TEMPLATE,477,100.0
+combined/vit_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,presence,Are lesions present on the leaf?,144,95.14
+combined/vit_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,presence,Do lesions appear on the leaf?,141,97.87
+combined/vit_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,presence,Does this leaf exhibit lesions?,189,98.94
+combined/vit_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,presence,Has this leaf got any lesions?,162,98.15
+combined/vit_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,presence,Is there a lesion on this leaf?,138,94.2
+combined/vit_bert_finetuned_mutan_paraphrases,Sheath blight on a rice leaf.,presence,TEMPLATE,774,97.03
